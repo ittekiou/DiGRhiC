@@ -1,19 +1,11 @@
 {
   "sll": "0.1",
   "commons": "https://ittekiou.github.io/DiGRhiC/",
-  "collected_at": "2026-12-01T09:57:58+00:00",
+  "collected_at": "2026-12-01T21:58:17+00:00",
   "nests": {
     "https://ittekiou.github.io/DiGRhiC/": {
       "name": "DiGRhiC｜Digital Gardeners' Rootwork",
-      "items": [
-        {
-          "title": "Update index.html",
-          "link": "https://ittekiou.github.io/DiGRhiC/",
-          "feed": "DiGRhiC｜GitHub Updates",
-          "published": "2026-11-21T11:34:48+00:00",
-          "fetched": "2026-12-01T09:57:58+00:00"
-        }
-      ]
+      "items": []
     },
     "https://ittekiou.github.io/dyxis/": {
       "name": "DyXis",
@@ -23,21 +15,21 @@
           "link": "https://www.are.na/block/53205550",
           "feed": "DyXis｜Are.na",
           "published": "2026-11-23T23:18:18+00:00",
-          "fetched": "2026-12-01T09:57:59+00:00"
+          "fetched": "2026-12-01T21:58:19+00:00"
         },
         {
           "title": "CESE PEC｜The Excreta Pit 🌱",
           "link": "https://www.are.na/cese-pec-the-rhizome-pit-a7jqy-i3aee/cese-pec-the-excreta-pit",
           "feed": "DyXis｜Are.na",
           "published": "2026-11-23T23:17:30+00:00",
-          "fetched": "2026-12-01T09:57:59+00:00"
+          "fetched": "2026-12-01T21:58:19+00:00"
         },
         {
           "title": "赤鬼・小赤鬼・小青鬼・青鬼の巣。 札には名前・/rss・/l…",
           "link": "https://bsky.app/profile/dyxis.substack.com/post/3n2zauohebk2r",
           "feed": "DyXis｜Bluesky",
           "published": "2026-11-23T23:11:00+00:00",
-          "fetched": "2026-12-01T09:57:59+00:00"
+          "fetched": "2026-12-01T21:58:19+00:00"
         }
       ]
     },
@@ -45,25 +37,25 @@
       "name": "LOCUS｜一狄 啓",
       "items": [
         {
+          "title": "The Little Bee That Couldn't Fly: Antventure! ── 飛べない蜂の子",
+          "link": "https://www.amazon.co.jp/dp/4911970057?&linkCode=ll2&tag=hatenadia0516-22&linkId=3da4b220190eb2f5152526b660531b6f&ref_=as_li_ss_tl",
+          "feed": "Living RACKs｜SCREP -処-（全部盛り）",
+          "published": "2026-12-01T23:20:02+09:00",
+          "fetched": "2026-12-01T21:58:20+00:00"
+        },
+        {
+          "title": "新刊情報 📚 Kindle＆paperback",
+          "link": "https://ez.discourse.group/t/topic/11#post_10",
+          "feed": "Living RACKs｜SCREP -処-（全部盛り）",
+          "published": "2026-12-01T23:16:27+09:00",
+          "fetched": "2026-12-01T21:58:20+00:00"
+        },
+        {
           "title": "ニクラス・ルーマンという社会学者がいた。 にくらしいルーマンツという蟻たちが生まれた。 なんの話か。笑 rooomとい…",
           "link": "https://bsky.app/profile/chelry.substack.com/post/3n3ls3ajc722m",
           "feed": "Living RACKs｜SCREP -処-（全部盛り）",
           "published": "2026-12-01T17:06:00+09:00",
-          "fetched": "2026-12-01T09:57:59+00:00"
-        },
-        {
-          "title": "── Gifted it forward. Free follow, free gift, free to go. か…",
-          "link": "https://bsky.app/profile/chelry.substack.com/post/3n3ljoxcei22w",
-          "feed": "Living RACKs｜SCREP -処-（全部盛り）",
-          "published": "2026-12-01T14:36:00+09:00",
-          "fetched": "2026-12-01T09:57:59+00:00"
-        },
-        {
-          "title": "不可逆更新の部屋 -reTup- AIとともになぞって謎る。── 声と文字の痕跡をたどり、過去との再遭遇を楽しむ。 ─…",
-          "link": "https://bsky.app/profile/chelry.substack.com/post/3n3ljjfnras2u",
-          "feed": "Living RACKs｜SCREP -処-（全部盛り）",
-          "published": "2026-12-01T14:33:00+09:00",
-          "fetched": "2026-12-01T09:57:59+00:00"
+          "fetched": "2026-12-01T21:58:20+00:00"
         }
       ]
     },
@@ -75,21 +67,21 @@
           "link": "https://note.com/echodemy/n/n1e50574f6793",
           "feed": "Echodemy（note）",
           "published": "2026-11-15T21:50:04+09:00",
-          "fetched": "2026-12-01T09:58:00+00:00"
+          "fetched": "2026-12-01T21:58:20+00:00"
         },
         {
           "title": "デジタルガーデンに「受け口」と「札」を立てる── GitHub Pages で Webmention を受け取るまで",
           "link": "https://note.com/echodemy/n/nb3c85078215f",
           "feed": "Echodemy（note）",
           "published": "2026-11-15T21:38:40+09:00",
-          "fetched": "2026-12-01T09:58:00+00:00"
+          "fetched": "2026-12-01T21:58:20+00:00"
         },
         {
           "title": "線路はない。走ってはじめて軌道が残る。",
           "link": "https://note.com/echodemy/n/n2501f5fbe21f",
           "feed": "Echodemy（note）",
           "published": "2026-11-14T12:13:44+09:00",
-          "fetched": "2026-12-01T09:58:00+00:00"
+          "fetched": "2026-12-01T21:58:20+00:00"
         }
       ]
     },
@@ -101,21 +93,21 @@
           "link": "https://ittekiou.github.io/CHIC-TEC/",
           "feed": "CHIC TEC の書き込み",
           "published": "2026-11-30T22:38:21+00:00",
-          "fetched": "2026-12-01T09:58:00+00:00"
+          "fetched": "2026-12-01T21:58:21+00:00"
         },
         {
           "title": "Collect eggs",
           "link": "https://ittekiou.github.io/CHIC-TEC/",
           "feed": "CHIC TEC の書き込み",
           "published": "2026-11-30T02:43:41+00:00",
-          "fetched": "2026-12-01T09:58:00+00:00"
+          "fetched": "2026-12-01T21:58:21+00:00"
         },
         {
           "title": "Collect eggs",
           "link": "https://ittekiou.github.io/CHIC-TEC/",
           "feed": "CHIC TEC の書き込み",
           "published": "2026-11-29T17:53:27+00:00",
-          "fetched": "2026-12-01T09:58:00+00:00"
+          "fetched": "2026-12-01T21:58:21+00:00"
         }
       ]
     }
